@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pattnaikdezi-netizen.github.io/funngro-website-revamp/sitemap.xml
+Sitemap: https://pattnaikdezi-netizen.github.io/fungro-website-revamp/sitemap.xml
+
 
 
